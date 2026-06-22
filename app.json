@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "DoO",
+    "slug": "doo-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.doo.healthcare",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "DoO uses your location during emergency SOS alerts so supervisors can find you.",
+        "NSCameraUsageDescription": "DoO uses the camera to scan QR connection codes."
+      }
+    },
+    "android": {
+      "package": "com.doo.healthcare",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "CAMERA",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "CALL_PHONE"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-camera",
+      [
+        "expo-notifications",
+        {
+          "color": "#5B8A8E"
+        }
+      ]
+    ]
+  }
+}
